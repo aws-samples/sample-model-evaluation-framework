@@ -1,0 +1,7 @@
+node_modules
+npm-debug.log
+*.js.map
+.git
+.gitignore
+README.md
+.DS_Store

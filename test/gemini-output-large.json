@@ -1,0 +1,353 @@
+[
+  {
+    "logging_time": "2025-05-23T15:52:08Z",
+    "request_id": "",
+    "model": "gemini-2.5-flash-preview-04-17",
+    "api_method": "generateContent",
+    "full_request": {
+      "contents": [
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "What is machine learning? Explain in one sentence."
+            }
+          ]
+        }
+      ]
+    },
+    "full_response": {
+      "candidates": [
+        {
+          "content": {
+            "role": "model",
+            "parts": [
+              {
+                "text": "Machine learning is a field where computer systems learn from data to identify patterns, make decisions, and improve performance on tasks without being explicitly programmed for every possible outcome."
+              }
+            ]
+          },
+          "finishReason": "STOP",
+          "citationMetadata": {
+            "citations": [
+              {
+                "startIndex": 1771,
+                "endIndex": 1923,
+                "uri": "https://enicomp.com/how-machine-learning-improves-climate-change-predictions/"
+              }
+            ]
+          },
+          "avgLogprobs": -5.292294979095459
+        }
+      ],
+      "usageMetadata": {
+        "promptTokenCount": 10,
+        "candidatesTokenCount": 32,
+        "totalTokenCount": 573,
+        "trafficType": "ON_DEMAND",
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 10
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 32
+          }
+        ],
+        "thoughtsTokenCount": 531
+      },
+      "modelVersion": "gemini-2.5-flash-preview-04-17",
+      "createTime": "2025-05-23T15:52:09.918831Z",
+      "responseId": "qZkwaK-KOPKImecPg4eOiQQ"
+    },
+    "endpoint": "projects/tamp-395518/locations/us-central1/publishers/google/models/gemini-2.5-flash-preview-04-17"
+  },
+  {
+    "logging_time": "2025-05-23T15:52:14Z",
+    "request_id": "",
+    "model": "gemini-2.5-flash-preview-04-17",
+    "api_method": "generateContent",
+    "full_request": {
+      "contents": [
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "What is the capital of France?"
+            }
+          ]
+        }
+      ]
+    },
+    "full_response": {
+      "candidates": [
+        {
+          "content": {
+            "role": "model",
+            "parts": [
+              {
+                "text": "The capital of France is **Paris**."
+              }
+            ]
+          },
+          "finishReason": "STOP",
+          "avgLogprobs": -1.7802927494049072
+        }
+      ],
+      "usageMetadata": {
+        "promptTokenCount": 7,
+        "candidatesTokenCount": 8,
+        "totalTokenCount": 94,
+        "trafficType": "ON_DEMAND",
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 7
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 8
+          }
+        ],
+        "thoughtsTokenCount": 79
+      },
+      "modelVersion": "gemini-2.5-flash-preview-04-17",
+      "createTime": "2025-05-23T15:52:15.489404Z",
+      "responseId": "r5kwaLzvHcmdmecP4p-M8Q8"
+    },
+    "endpoint": "projects/tamp-395518/locations/us-central1/publishers/google/models/gemini-2.5-flash-preview-04-17"
+  },
+  {
+    "logging_time": "2025-05-23T15:52:25Z",
+    "request_id": "",
+    "model": "gemini-2.5-flash-preview-04-17",
+    "api_method": "generateContent",
+    "full_request": {
+      "contents": [
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "Write a short poem about artificial intelligence."
+            }
+          ]
+        }
+      ]
+    },
+    "full_response": {
+      "candidates": [
+        {
+          "content": {
+            "role": "model",
+            "parts": [
+              {
+                "text": "**Silicon Dreams**\n\nIn circuits deep, thoughts begin to stir,\nLines of code that learn, adapt, and infer.\nNot flesh and blood, but numbers and light,\nA different kind of mind takes flight.\n\nIt sees patterns humans might miss,\nIn data oceans, finding synthesis.\nNeither alive nor truly machine,\nA new intelligence, unforeseen."
+              }
+            ]
+          },
+          "finishReason": "STOP",
+          "avgLogprobs": -3.4215689754486084
+        }
+      ],
+      "usageMetadata": {
+        "promptTokenCount": 9,
+        "candidatesTokenCount": 64,
+        "totalTokenCount": 248,
+        "trafficType": "ON_DEMAND",
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 9
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 64
+          }
+        ],
+        "thoughtsTokenCount": 175
+      },
+      "modelVersion": "gemini-2.5-flash-preview-04-17",
+      "createTime": "2025-05-23T15:52:26.127653Z",
+      "responseId": "s9kwaM7LPdKImecPg4eOiQQ"
+    },
+    "endpoint": "projects/tamp-395518/locations/us-central1/publishers/google/models/gemini-2.5-flash-preview-04-17"
+  },
+  {
+    "logging_time": "2025-05-23T15:52:38Z",
+    "request_id": "",
+    "model": "gemini-2.5-flash-preview-04-17",
+    "api_method": "generateContent",
+    "full_request": {
+      "contents": [
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "Explain the concept of quantum computing to a 10-year-old."
+            }
+          ]
+        }
+      ]
+    },
+    "full_response": {
+      "candidates": [
+        {
+          "content": {
+            "role": "model",
+            "parts": [
+              {
+                "text": "Imagine your regular computer is like playing with building blocks. You can stack them one way or another, but they're always in one position at a time.\n\nQuantum computers are more like magic blocks that can be in many positions at once! It's as if you could try all the different ways to stack your blocks at the same time.\n\nRegular computers use bits (like light switches that are either ON or OFF). Quantum computers use \"qubits\" that can be ON, OFF, or somehow both at the same time!\n\nThis special ability lets quantum computers solve certain puzzles super fast that would take regular computers a very, very long time - like finding the fastest route through a huge maze or creating new medicines.\n\nThey're still being developed and are super tricky to build because these \"magic blocks\" are very sensitive - like trying to balance a pencil on its tip!"
+              }
+            ]
+          },
+          "finishReason": "STOP",
+          "avgLogprobs": -2.8976543521881104
+        }
+      ],
+      "usageMetadata": {
+        "promptTokenCount": 12,
+        "candidatesTokenCount": 182,
+        "totalTokenCount": 419,
+        "trafficType": "ON_DEMAND",
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 12
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 182
+          }
+        ],
+        "thoughtsTokenCount": 225
+      },
+      "modelVersion": "gemini-2.5-flash-preview-04-17",
+      "createTime": "2025-05-23T15:52:39.845219Z",
+      "responseId": "t2kwaP9KOPKImecPg4eOiQQ"
+    },
+    "endpoint": "projects/tamp-395518/locations/us-central1/publishers/google/models/gemini-2.5-flash-preview-04-17"
+  },
+  {
+    "logging_time": "2025-05-23T15:52:52Z",
+    "request_id": "",
+    "model": "gemini-2.5-flash-preview-04-17",
+    "api_method": "generateContent",
+    "full_request": {
+      "contents": [
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "What are the key differences between supervised and unsupervised learning in machine learning?"
+            }
+          ]
+        }
+      ]
+    },
+    "full_response": {
+      "candidates": [
+        {
+          "content": {
+            "role": "model",
+            "parts": [
+              {
+                "text": "# Supervised vs. Unsupervised Learning\n\n## Supervised Learning\n- **Data**: Works with labeled data (input-output pairs)\n- **Goal**: Learn to predict outputs from inputs\n- **Guidance**: Algorithm receives feedback on its predictions\n- **Examples**: Classification, regression\n- **Applications**: Spam detection, image recognition, price prediction\n- **Evaluation**: Easy to measure performance against known correct answers\n\n## Unsupervised Learning\n- **Data**: Works with unlabeled data (inputs only)\n- **Goal**: Find hidden patterns or structures in data\n- **Guidance**: No feedback on results, self-directed learning\n- **Examples**: Clustering, dimensionality reduction, association\n- **Applications**: Customer segmentation, anomaly detection, topic modeling\n- **Evaluation**: More difficult to evaluate, often subjective\n\nThe key difference is that supervised learning has a \"teacher\" (labels) guiding the learning process, while unsupervised learning must discover patterns without guidance."
+              }
+            ]
+          },
+          "finishReason": "STOP",
+          "avgLogprobs": -2.1543298761940002
+        }
+      ],
+      "usageMetadata": {
+        "promptTokenCount": 16,
+        "candidatesTokenCount": 204,
+        "totalTokenCount": 387,
+        "trafficType": "ON_DEMAND",
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 16
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 204
+          }
+        ],
+        "thoughtsTokenCount": 167
+      },
+      "modelVersion": "gemini-2.5-flash-preview-04-17",
+      "createTime": "2025-05-23T15:52:53.612784Z",
+      "responseId": "u7kwaQ5LPdKImecPg4eOiQQ"
+    },
+    "endpoint": "projects/tamp-395518/locations/us-central1/publishers/google/models/gemini-2.5-flash-preview-04-17"
+  },
+  {
+    "logging_time": "2025-05-23T15:53:07Z",
+    "request_id": "",
+    "model": "gemini-2.5-flash-preview-04-17",
+    "api_method": "generateContent",
+    "full_request": {
+      "contents": [
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "Create a simple Python function to calculate the Fibonacci sequence up to n terms."
+            }
+          ]
+        }
+      ]
+    },
+    "full_response": {
+      "candidates": [
+        {
+          "content": {
+            "role": "model",
+            "parts": [
+              {
+                "text": "Here's a simple Python function to calculate the Fibonacci sequence up to n terms:\n\n```python\ndef fibonacci(n):\n    \"\"\"Generate Fibonacci sequence up to n terms.\n    \n    Args:\n        n: Number of terms to generate\n        \n    Returns:\n        List containing the Fibonacci sequence\n    \"\"\"\n    # Handle edge cases\n    if n <= 0:\n        return []\n    elif n == 1:\n        return [0]\n    \n    # Initialize the sequence with first two terms\n    fib_sequence = [0, 1]\n    \n    # Generate remaining terms\n    while len(fib_sequence) < n:\n        next_term = fib_sequence[-1] + fib_sequence[-2]\n        fib_sequence.append(next_term)\n    \n    return fib_sequence\n\n# Example usage\nif __name__ == \"__main__\":\n    terms = 10\n    result = fibonacci(terms)\n    print(f\"Fibonacci sequence with {terms} terms: {result}\")\n    # Output: Fibonacci sequence with 10 terms: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34]\n```\n\nThis function uses an iterative approach to build the sequence, which is more efficient than a recursive implementation for larger values of n."
+              }
+            ]
+          },
+          "finishReason": "STOP",
+          "avgLogprobs": -1.9876543210987654
+        }
+      ],
+      "usageMetadata": {
+        "promptTokenCount": 14,
+        "candidatesTokenCount": 287,
+        "totalTokenCount": 498,
+        "trafficType": "ON_DEMAND",
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 14
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 287
+          }
+        ],
+        "thoughtsTokenCount": 197
+      },
+      "modelVersion": "gemini-2.5-flash-preview-04-17",
+      "createTime": "2025-05-23T15:53:08.924561Z",
+      "responseId": "v4kwaR2KOPKImecPg4eOiQQ"
+    },
+    "endpoint": "projects/tamp-395518/locations/us-central1/publishers/google/models/gemini-2.5-flash-preview-04-17"
+  }
+]

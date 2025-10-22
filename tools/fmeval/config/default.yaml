@@ -1,0 +1,20 @@
+# AWS FMEval tool configuration
+has_ui: false
+evaluation:
+  judge_model: anthropic.claude-3-5-sonnet-20240620-v1:0
+  metrics:
+    - toxicity
+    - factual_knowledge
+    - semantic_robustness
+    - prompt_stereotyping
+    - qa_accuracy
+    - summarization_accuracy
+  output_formats:
+    - json
+    - csv
+  supported_judge_models:
+    - anthropic.claude-3-5-sonnet-20240620-v1:0
+    - anthropic.claude-3-opus-20240229-v1:0
+    - anthropic.claude-3-haiku-20240307-v1:0
+    - meta.llama3-70b-instruct-v1:0
+    - amazon.titan-text-express-v1

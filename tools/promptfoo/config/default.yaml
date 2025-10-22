@@ -1,0 +1,10 @@
+# Promptfoo tool configuration
+has_ui: true
+evaluation:
+  metrics:
+    - accuracy
+    - latency
+    - cost
+  output_formats:
+    - json
+    - table

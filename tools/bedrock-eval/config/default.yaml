@@ -1,0 +1,53 @@
+# AWS Bedrock Model Evaluation Jobs configuration
+has_ui: false
+evaluation:
+  # Default to using Claude 3.5 Sonnet as the judge model
+  judge_model: anthropic.claude-3-5-sonnet-20240620-v1:0
+  evaluation_type: "bedrock_evaluation_job"
+  # Metrics for Model as a Judge evaluations
+  metrics:
+    # Quality assessment metrics
+    - Builtin.Correctness
+    - Builtin.Completeness
+    - Builtin.Faithfulness
+    - Builtin.Helpfulness
+    - Builtin.Coherence
+    - Builtin.Relevance
+    - Builtin.FollowingInstructions
+    - Builtin.ProfessionalStyleAndTone
+    # Responsible AI metrics
+    - Builtin.Harmfulness
+    - Builtin.Stereotyping
+    - Builtin.Refusal
+  # Task types for Model as a Judge evaluations
+  task_types:
+    - General
+  output_formats:
+    - json
+    - csv
+  # Supported judge models from AWS documentation
+  supported_judge_models:
+    # Built-in metrics evaluator models
+    - mistral.mistral-large-2402-v1:0
+    - anthropic.claude-3-5-sonnet-20240620-v1:0
+    - anthropic.claude-3-haiku-20240307-v1:0
+    - meta.llama3-1-70b-instruct-v1:0
+    # Custom metrics evaluator models
+    - mistral.mistral-large-2407-v1:0
+    - anthropic.claude-3-5-sonnet-20241022-v2:0
+    - anthropic.claude-3-5-haiku-20241022-v1:0
+    - meta.llama3-3-70b-instruct-v1:0
+    - amazon.nova-pro-v1:0
+  # AWS Bedrock Model Evaluation Jobs parameters
+  parameters:
+    # S3 configuration
+    s3_config:
+      dataset_prefix: "bedrock-eval/dataset"
+      output_prefix: "bedrock-eval/output"
+      
+    # Job configuration
+    job_config:
+      wait_for_completion: true
+      polling_interval_seconds: 30
+      job_timeout_seconds: 3600
+      max_wait_time_seconds: 3600

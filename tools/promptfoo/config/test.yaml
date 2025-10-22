@@ -1,0 +1,56 @@
+# yaml-language-server: $schema=https://promptfoo.dev/config-schema.json
+description: ''
+env:
+  AWS_BEDROCK_REGION: us-east-1
+extensions: []
+prompts:
+  - >-
+    Write a short, fun story about a {{animal}} going on an adventure in
+    {{location}}. Make it entertaining and suitable for children.
+providers:
+  - id: bedrock:us.amazon.nova-lite-v1:0
+    label: 'Bedrock: Amazon Titan Nova Lite'
+    config:
+      max_tokens: 1024
+      temperature: 0.5
+      region: us-east-1
+  - id: bedrock:us.anthropic.claude-3-5-sonnet-20241022-v2:0
+    label: 'Bedrock: Claude 3.5 Sonnet'
+    config:
+      max_tokens: 1024
+      temperature: 0.5
+      anthropic_version: bedrock-2023-05-31
+      region: us-east-1
+scenarios: []
+tests:
+  - description: Fun animal adventure story
+    vars:
+      animal: penguin
+      location: tropical island
+    assert:
+      - type: contains-any
+        value:
+          - penguin
+          - adventure
+          - tropical
+          - island
+      - type: llm-rubric
+        value: >- # The rubric criteria
+          Is this a fun, child-friendly story featuring a penguin on a tropical
+          island adventure?
+
+          Criteria:
+          1. Does it mention a penguin as the main character?
+          2. Does the story take place on a tropical island?
+          3. Is it entertaining and appropriate for children?
+          4. Does it have a sense of adventure?
+        # Specify the provider to use for THIS assertion (the grader)
+        provider:
+          # Use your Bedrock Claude Sonnet provider ID
+          id: bedrock:us.anthropic.claude-3-5-sonnet-20241022-v2:0
+          config:
+            # Include necessary config for the grader model
+            region: us-east-1
+            # You might adjust temperature for grading, often lower
+            temperature: 0.1
+            anthropic_version: bedrock-2023-05-31
